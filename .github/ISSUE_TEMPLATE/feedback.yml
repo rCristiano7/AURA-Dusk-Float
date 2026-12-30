@@ -1,0 +1,31 @@
+name: "ملاحظات التجربة · Feedback"
+description: "شاركنا مشكلة أو اقتراحاً في AURA · Report an issue or suggest an improvement"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        البلاغ عام. أخفِ الأسماء والملاحظات وأي بيانات شخصية من الصور، ولا ترفق سجلات كاملة.
+        This report is public. Remove personal details from screenshots and omit full logs.
+  - type: input
+    id: version
+    attributes:
+      label: "إصدار AURA وطريقة التشغيل · Version and edition"
+      placeholder: "3.0.0 · Portable / Installer"
+    validations:
+      required: true
+  - type: input
+    id: display
+    attributes:
+      label: "ويندوز وتكبير الشاشة · Windows and display scaling"
+      placeholder: "Windows 11 · 125% · 165 Hz"
+  - type: textarea
+    id: experience
+    attributes:
+      label: "وش جربت ووش صار؟ · What did you try and what happened?"
+      description: "اذكر الخطوات والفرق بين النتيجة الفعلية والمتوقعة. · Include the steps and what you expected."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "وش التغيير اللي تقترحه؟ · What would improve it?"
